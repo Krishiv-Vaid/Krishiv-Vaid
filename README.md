@@ -64,15 +64,15 @@ Full details at [krishvaid.me](https://krishvaid.me).
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-dark-compact.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-light-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-dark.svg">
-  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-light.svg" width="100%" alt="TinyTorch, in progress. A deep learning framework from scratch in C++20: strided tensors with broadcasting and zero-copy views, reverse-mode autodiff, NN layers and SGD/Adam, with gradients checked against finite differences. Next: an arena allocator and a cache-blocked AVX2/FMA matmul kernel benchmarked against OpenBLAS. C++20, Python, AVX2, CMake.">
+  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-light.svg" width="100%" alt="TinyTorch, active. A deep learning framework from scratch in C++20: autodiff to any order, hand-written AVX2/AVX-512 kernels, a graph compiler, and GPT-2 and Llama models that load real checkpoints and reproduce PyTorch's outputs. 0.9 to 1.3 times the speed of OpenBLAS matmul, 3.2 times faster than textbook attention at a peak of 16 MiB instead of 840, 161 C++ tests in CI. C++20, Python, AVX2, CMake.">
 </picture>
 </a>
 
 <p>
   <a href="https://github.com/Krishiv-Vaid/tinytorch"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/tt-lang.svg" alt="c++20"></a>
-  <a href="https://github.com/Krishiv-Vaid/tinytorch"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/tt-status.svg" alt="status: in progress"></a>
+  <a href="https://github.com/Krishiv-Vaid/tinytorch"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/tt-status.svg" alt="status: active"></a>
   <a href="https://github.com/Krishiv-Vaid/tinytorch/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/tt-license.svg" alt="license: MIT"></a>
-  <br><sub>&nbsp;<a href="https://github.com/Krishiv-Vaid/tinytorch">repository</a> · in progress, so no benchmarks yet · diagram: a transpose is a zero-copy view</sub>
+  <br><sub>&nbsp;<a href="https://github.com/Krishiv-Vaid/tinytorch">repository</a> · <a href="https://github.com/Krishiv-Vaid/tinytorch#performance">benchmarks</a>: 4 threads, Intel Xeon, matmul sizes 128–2048, attention at 4,096 tokens · diagram: a transpose is a zero-copy view</sub>
 </p>
 
 <br>
@@ -123,11 +123,9 @@ Full details at [krishvaid.me](https://krishvaid.me).
 |:--|:--|:--|
 | [`double-pendulum`](https://github.com/Krishiv-Vaid/double-pendulum) | chaos laboratory for the double pendulum; dashboard runs in the browser via Pyodide | active · [demo](https://krishiv-vaid.github.io/double-pendulum/) |
 | [`centsible`](https://github.com/Krishiv-Vaid/centsible) | savings planner for teens in Ontario · BHSS hackathon winner | live · [app](https://centsible-ca.netlify.app/) |
-| [`tinytorch`](https://github.com/Krishiv-Vaid/tinytorch) | deep learning framework from scratch in C++20: strided tensors with zero-copy views, reverse-mode autodiff, NN layers and SGD/Adam checked against finite differences, and an AVX2/FMA matmul benchmarked against OpenBLAS | in progress |
+| [`tinytorch`](https://github.com/Krishiv-Vaid/tinytorch) | deep learning framework from scratch in C++20: autodiff to any order, AVX2/AVX-512 kernels benchmarked against OpenBLAS, a graph compiler, and GPT-2/Llama inference checked against PyTorch | active |
 | [`personal-website`](https://github.com/Krishiv-Vaid/personal-website) | source for [krishvaid.me](https://krishvaid.me): my work, research and projects in plain HTML, CSS and JavaScript (no framework, no build step), with light and dark themes and a visitor counter on a Cloudflare Worker | live |
 | [`Krishiv-Vaid`](https://github.com/Krishiv-Vaid/Krishiv-Vaid) | this profile: ASCII portrait pipeline, koi pond, live stats, all generated | daily |
-
-<sub>"in progress" repositories don't contain code yet.</sub>
 </details>
 
 <br>

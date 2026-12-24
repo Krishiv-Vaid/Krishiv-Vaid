@@ -101,8 +101,7 @@ chosen parameters are `FINAL` in `scripts/generate_portrait.py`.
 - Prose: `README.md`.
 
 Keep every number traceable to the resume, the portfolio or the project's own
-README or benchmarks. TinyTorch is marked in progress, and its card claims no
-results.
+README or benchmarks. TinyTorch's come from its README and `bench/results/`.
 
 ## The daily workflow
 

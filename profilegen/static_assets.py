@@ -264,13 +264,15 @@ PROJECTS = [
     Project(
         slug="tinytorch",
         name="TinyTorch",
-        tag="in progress",
-        description=("A deep learning framework from scratch in C++20: strided tensors with "
-                     "broadcasting and zero-copy views, reverse-mode autodiff, NN layers and "
-                     "SGD/Adam, with gradients checked against finite differences. Next: an arena "
-                     "allocator and a cache-blocked AVX2/FMA matmul kernel benchmarked against "
-                     "OpenBLAS."),
-        # no stat tiles: it's in progress and nothing has been benchmarked yet
+        tag="active",
+        description=("A deep learning framework from scratch in C++20: autodiff to any order, "
+                     "hand-written AVX2/AVX-512 kernels, a graph compiler, and GPT-2 and Llama "
+                     "models that load real checkpoints and reproduce PyTorch's outputs."),
+        # from the tinytorch README and bench/results (4 threads, Xeon, AVX-512);
+        # attention is causal, 1 x 4 x 4096 x 64, forward + backward
+        metrics=[Metric("0.9–1.3×", "OpenBLAS matmul speed"), Metric("3.2×", "vs textbook attention"),
+                 Metric("16 MiB", "its peak, textbook 840"), Metric("161", "C++ tests in CI")],
+        detail="serving engine · int8 · data parallelism · Python bindings",
         tech="c++20 · python · avx2 · cmake",
         visual="tensor",
     ),
@@ -468,7 +470,7 @@ def badge(label: str, value: str, size: float = 12.0) -> str:
 BADGES: dict[str, list[tuple[str, str, str, str]]] = {
     "tinytorch": [
         ("tt-lang", "c++", "20", "https://github.com/Krishiv-Vaid/tinytorch"),
-        ("tt-status", "status", "in progress", "https://github.com/Krishiv-Vaid/tinytorch"),
+        ("tt-status", "status", "active", "https://github.com/Krishiv-Vaid/tinytorch"),
         ("tt-license", "license", "MIT", "https://github.com/Krishiv-Vaid/tinytorch/blob/main/LICENSE"),
     ],
     "double-pendulum": [
