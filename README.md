@@ -64,7 +64,7 @@ Full details at [krishvaid.me](https://krishvaid.me).
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-dark-compact.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-light-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-dark.svg">
-  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-light.svg" width="100%" alt="TinyTorch, active. A deep learning framework from scratch in C++20: autodiff to any order, hand-written AVX2/AVX-512 kernels, a graph compiler, and GPT-2 and Llama models that load real checkpoints and reproduce PyTorch's outputs. 0.9 to 1.3 times the speed of OpenBLAS matmul, 3.2 times faster than textbook attention at a peak of 16 MiB instead of 840, 161 C++ tests in CI. C++20, Python, AVX2, CMake.">
+  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/tinytorch-light.svg" width="100%" alt="TinyTorch, active. A deep learning framework from scratch in C++20: autodiff to any order, hand-written AVX2/AVX-512 kernels, a graph compiler, and GPT-2 and Llama models that load real checkpoints and reproduce PyTorch's outputs. 0.9 to 1.2 times the speed of OpenBLAS matmul, 3.2 times faster than textbook attention at a peak of 16 MiB instead of 840, 161 C++ tests in CI. C++20, Python, AVX2, CMake.">
 </picture>
 </a>
 
@@ -72,7 +72,7 @@ Full details at [krishvaid.me](https://krishvaid.me).
   <a href="https://github.com/Krishiv-Vaid/tinytorch"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/tt-lang.svg" alt="c++20"></a>
   <a href="https://github.com/Krishiv-Vaid/tinytorch"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/tt-status.svg" alt="status: active"></a>
   <a href="https://github.com/Krishiv-Vaid/tinytorch/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/tt-license.svg" alt="license: MIT"></a>
-  <br><sub>&nbsp;<a href="https://github.com/Krishiv-Vaid/tinytorch">repository</a> · <a href="https://github.com/Krishiv-Vaid/tinytorch#performance">benchmarks</a>: 4 threads, Intel Xeon, matmul sizes 128–2048, attention at 4,096 tokens · diagram: a transpose is a zero-copy view</sub>
+  <br><sub>&nbsp;<a href="https://github.com/Krishiv-Vaid/tinytorch">repository</a> · <a href="https://github.com/Krishiv-Vaid/tinytorch#performance">benchmarks</a>: 4 threads, Intel Xeon, square matmul 128–2048, attention at 4,096 tokens · diagram: a transpose is a zero-copy view</sub>
 </p>
 
 <br>
