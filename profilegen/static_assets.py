@@ -270,7 +270,7 @@ PROJECTS = [
                      "models that load real checkpoints and reproduce PyTorch's outputs."),
         # from the tinytorch README and bench/results (4 threads, Xeon, AVX-512);
         # attention is causal, 1 x 4 x 4096 x 64, forward + backward
-        metrics=[Metric("0.9–1.3×", "OpenBLAS matmul speed"), Metric("3.2×", "vs textbook attention"),
+        metrics=[Metric("0.9–1.2×", "OpenBLAS matmul speed"), Metric("3.2×", "vs textbook attention"),
                  Metric("16 MiB", "its peak, textbook 840"), Metric("161", "C++ tests in CI")],
         detail="serving engine · int8 · data parallelism · Python bindings",
         tech="c++20 · python · avx2 · cmake",
