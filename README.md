@@ -11,7 +11,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-dark-compact.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-dark.svg">
-  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light.svg" width="100%" alt="Krishiv Vaid, drawn in monospaced characters from a photograph, beside a terminal-style summary: University of Waterloo, studying math, computer science and statistics; uptime counted from June 22, 2008; focus on ML, AI4Science and mathematics; Software Engineer at USAMO Guide and Waterloo Rocketry, Machine Learning Engineer at Orangutany; research in AI for science and mathematics at MIT CSAIL and harmonic analysis at the University of Toronto; Python, C++, TypeScript; krishvaid.me; kvaid@uwaterloo.ca.">
+  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light.svg" width="100%" alt="Krishiv Vaid, drawn in monospaced characters from a photograph, beside a terminal-style summary: University of Waterloo, studying math, computer science and statistics; uptime counted from June 22, 2008; focus on ML, AI4Science and mathematics; Software Engineer at USAMO Guide and Waterloo Rocketry, Machine Learning Engineer at Orangutany; research on fast radio bursts at the Perimeter Institute and harmonic analysis at the University of Toronto; Python, C++, TypeScript; krishvaid.me; kvaid@uwaterloo.ca.">
 </picture>
 
 <picture>
@@ -23,7 +23,7 @@
 
 I study computer science and statistics at the **University of Waterloo**.
 
-I like building things where code and math meet: physics simulations, machine learning tools, and the web apps around them. Right now that means USAMO Guide, ground software for Waterloo Rocketry, and research on AI for mathematics at MIT CSAIL.
+I like building things where code and math meet: physics simulations, machine learning tools, and the web apps around them. Right now that means USAMO Guide, ground software for Waterloo Rocketry, and helping search for fast radio bursts at the Perimeter Institute.
 
 When I'm not coding, I'm usually playing chess, swimming, or stuck on a math problem.
 
@@ -44,7 +44,7 @@ When I'm not coding, I'm usually playing chess, swimming, or stuck on a math pro
 
 <sub><b>research</b></sub>
 
-- **[MIT CSAIL](https://www.csail.mit.edu)** · Researcher, AI for Science & Mathematics · formalising math so proofs written by models can be machine-checked
+- **[Perimeter Institute for Theoretical Physics](https://perimeterinstitute.ca)** · Research Assistant, Fast Radio Bursts · helping with Kendrick Smith’s work on finding millisecond radio bursts with the CHIME and CHORD telescopes
 - **[University of Toronto, Department of Mathematics](https://www.math.toronto.edu)** · Research Assistant, Harmonic Analysis · L<sup>p</sup> bounds for maximal averages
 - **STEMinate** · Research Intern, Brain–Computer Interfaces · sole author of *[Dream Engineering](https://doi.org/10.5281/zenodo.24373952)*
 

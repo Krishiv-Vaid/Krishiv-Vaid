@@ -29,7 +29,7 @@ SECTIONS: list[tuple[str | None, list[tuple[str, str]]]] = [
         ("orangutany", "Machine Learning Engineer"),
     ]),
     ("research", [
-        ("mit-csail", "AI for Science & Mathematics"),
+        ("perimeter", "Fast Radio Bursts"),
         ("uoft.math", "Harmonic Analysis"),
     ]),
     ("languages", [
