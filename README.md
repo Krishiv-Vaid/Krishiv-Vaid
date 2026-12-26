@@ -88,13 +88,13 @@ Full details at [krishvaid.me](https://krishvaid.me).
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/double-pendulum-dark-compact.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/double-pendulum-light-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/double-pendulum-dark.svg">
-  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/double-pendulum-light.svg" width="100%" alt="Double Pendulum Simulator. A chaos laboratory: Lagrangian equations of motion, RK4, RK45 and DOP853 integrators, Lyapunov exponents and Poincaré sections, and a Python dashboard running in the browser via Pyodide. 7.8 million pendulum-steps per second on a 1000-pendulum ensemble, 640k steps per second on a single trajectory, 3.6x multiprocess speedup, 150 tests in CI.">
+  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/projects/double-pendulum-light.svg" width="100%" alt="Double Pendulum Simulator. A chaos laboratory in the browser: throw a pendulum, watch a live swarm of up to 20,000 drift apart, explore a fractal of flip times, or run guided physics experiments. The page runs the real Python engine through Pyodide. 7.8 million pendulum-steps per second on a 1000-pendulum ensemble, 640k steps per second on a single trajectory, energy error 1.9e-7, 273 automated tests.">
 </picture>
 </a>
 
 <p>
   <a href="https://github.com/Krishiv-Vaid/double-pendulum/blob/main/pyproject.toml"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/dp-python.svg" alt="python >=3.10"></a>
-  <a href="https://github.com/Krishiv-Vaid/double-pendulum/tree/main/tests"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/dp-tests.svg" alt="tests: 150 pytest"></a>
+  <a href="https://github.com/Krishiv-Vaid/double-pendulum/tree/main/tests"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/dp-tests.svg" alt="tests: 273 pytest"></a>
   <a href="https://github.com/Krishiv-Vaid/double-pendulum#physics"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/dp-integrators.svg" alt="integrators: RK4, RK45, DOP853"></a>
   <a href="https://krishiv-vaid.github.io/double-pendulum/"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/dp-demo.svg" alt="demo: live, Pyodide"></a>
   <a href="https://github.com/Krishiv-Vaid/double-pendulum/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/badges/dp-license.svg" alt="license: MIT"></a>
@@ -134,7 +134,7 @@ Full details at [krishvaid.me](https://krishvaid.me).
 
 | repository | | status |
 |:--|:--|:--|
-| [`double-pendulum`](https://github.com/Krishiv-Vaid/double-pendulum) | chaos laboratory for the double pendulum; dashboard runs in the browser via Pyodide | active · [demo](https://krishiv-vaid.github.io/double-pendulum/) |
+| [`double-pendulum`](https://github.com/Krishiv-Vaid/double-pendulum) | chaos laboratory for the double pendulum: throwing, live swarms, fractal maps and guided experiments, in the browser via Pyodide | active · [demo](https://krishiv-vaid.github.io/double-pendulum/) |
 | [`centsible`](https://github.com/Krishiv-Vaid/centsible) | savings planner for teens in Ontario · BHSS hackathon winner | live · [app](https://centsible-ca.netlify.app/) |
 | [`tinytorch`](https://github.com/Krishiv-Vaid/tinytorch) | deep learning framework from scratch in C++20: autodiff to any order, AVX2/AVX-512 kernels benchmarked against OpenBLAS, a graph compiler, and GPT-2/Llama inference checked against PyTorch | active |
 | [`endgame`](https://github.com/Krishiv-Vaid/endgame) | chess engine from scratch in C++20 with a neural network trained on its own games; board and game review run in the browser via WebAssembly | active · [play](https://krishiv-vaid.github.io/endgame/) |
@@ -142,7 +142,7 @@ Full details at [krishvaid.me](https://krishvaid.me).
 | [`q-narayana-log-concavity`](https://github.com/Krishiv-Vaid/q-narayana-log-concavity) | paper, programs and certificates for the *q*-*m*-Narayana proof | preprint |
 | [`winkler-pairs`](https://github.com/Krishiv-Vaid/winkler-pairs) | paper, optimal solutions and verifier for Sorting Pairs in Bins | preprint |
 | [`math-papers`](https://github.com/Krishiv-Vaid/math-papers) | notes on open problems, starting with Erdős #647 and #307 | early |
-| [`personal-website`](https://github.com/Krishiv-Vaid/personal-website) | source for [krishvaid.me](https://krishvaid.me): my work, research and projects in plain HTML, CSS and JavaScript (no framework, no build step), with light and dark themes and a visitor counter on a Cloudflare Worker | live |
+| [`personal-website`](https://github.com/Krishiv-Vaid/personal-website) | source for [krishvaid.me](https://krishvaid.me): my work, research and projects in plain HTML, CSS and JavaScript (no framework, no build step), with ivory, light and dark themes and a visitor counter on a Cloudflare Worker | live |
 | [`Krishiv-Vaid`](https://github.com/Krishiv-Vaid/Krishiv-Vaid) | this profile: ASCII portrait pipeline, koi pond, live stats, all generated | daily |
 </details>
 
