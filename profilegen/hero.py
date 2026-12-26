@@ -19,7 +19,7 @@ SECTIONS: list[tuple[str | None, list[tuple[str, str]]]] = [
     (None, [
         ("user", "Krishiv Vaid"),
         ("institution", "University of Waterloo"),
-        ("program", "Math, CS & Statistics"),
+        ("program", "CS, Combinatorics & Optimization"),
         ("focus", "ML · AI4Science · Mathematics"),
         ("interests", "Distributed Systems, SciComp, AI"),
     ]),
