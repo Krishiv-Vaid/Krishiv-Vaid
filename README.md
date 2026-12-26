@@ -52,7 +52,7 @@ When I'm not coding, I'm usually playing chess, swimming, or stuck on a math pro
 
 - **[Coefficientwise log-concavity of the *q*-*m*-Narayana numbers](https://doi.org/10.5281/zenodo.25618139)** · preprint, Dec 2026 · computer-assisted proof of a conjecture of Rodelet–Causse and Tevlin · [code](https://github.com/Krishiv-Vaid/q-narayana-log-concavity)
 - **[Sorting Pairs in Bins: Exact Values Through 39 and a Recurrence for Odd Sizes](https://hexagonmath.org/2612.07537v1)** · preprint, Dec 2026 · the fewest exchanges that solve Winkler's sorting puzzle · [code](https://github.com/Krishiv-Vaid/winkler-pairs)
-- **[Dream Engineering](https://doi.org/10.5281/zenodo.24373952)** · preprint, Nov 2026 · a review of brain–computer interfaces and neurostimulation for influencing dreams
+- **[Dream Engineering](https://doi.org/10.5281/zenodo.24373952)** · preprint, Dec 2026 · a review of brain–computer interfaces and neurostimulation for influencing dreams
 
 Full details at [krishvaid.me](https://krishvaid.me).
 
