@@ -38,7 +38,7 @@ When I'm not coding, I'm usually playing chess, swimming, or stuck on a math pro
   <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/sections/02-experience-light.svg" width="100%" alt="02 experience">
 </picture>
 
-- **[USAMO Guide](https://usamoguide.com)** · Software Engineer · infrastructure for an olympiad math platform used by 130,000+ students
+- **[USAMO Guide](https://usamoguide.com)** · Software Engineer · infrastructure for an olympiad math platform used by 300,000+ students worldwide, with 173 lessons across four tracks
 - **[Waterloo Rocketry](https://www.waterloorocketry.com)** · Software Engineer · ground-systems software and live telemetry dashboards for engine tests
 - **Orangutany** · Machine Learning Engineer · computer-vision species identification, from the Node.js API to an iOS app
 
