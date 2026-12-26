@@ -46,7 +46,7 @@ When I'm not coding, I'm usually playing chess, swimming, or stuck on a math pro
 
 - **[Perimeter Institute for Theoretical Physics](https://perimeterinstitute.ca)** · Research Assistant, Fast Radio Bursts · helping with Kendrick Smith’s work on finding millisecond radio bursts with the CHIME and CHORD telescopes
 - **[University of Toronto, Department of Mathematics](https://www.math.toronto.edu)** · Research Assistant, Harmonic Analysis · L<sup>p</sup> bounds for maximal averages
-- **STEMinate** · Research Intern, Brain–Computer Interfaces · sole author of *[Dream Engineering](https://doi.org/10.5281/zenodo.24373952)*
+- **[Stanford Artificial Intelligence Laboratory](https://ai.stanford.edu)** · Research Intern, Brain–Computer Interfaces · sole author of *[Dream Engineering](https://doi.org/10.5281/zenodo.24373952)*, working with researchers from the lab and professionals from Neuralink
 
 <sub><b>papers</b></sub>
 
