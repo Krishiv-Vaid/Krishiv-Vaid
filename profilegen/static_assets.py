@@ -280,12 +280,12 @@ PROJECTS = [
         slug="double-pendulum",
         name="Double Pendulum Simulator",
         tag="live demo",
-        description=("A chaos laboratory for the double pendulum: Lagrangian equations of motion, "
-                     "verified integrators, Lyapunov exponents and Poincaré sections, and a full "
-                     "Python dashboard that runs in the browser through Pyodide."),
+        description=("A chaos laboratory in the browser: throw a pendulum, watch a live swarm drift "
+                     "apart, explore a fractal of flip times, or run guided physics experiments. "
+                     "The page runs the real Python engine through Pyodide."),
         metrics=[Metric("7.8M", "pendulum-steps/s"), Metric("640k", "steps/s, 1 trajectory"),
-                 Metric("3.6×", "multiprocess speedup"), Metric("150", "tests in CI")],
-        detail="RK4 · RK45 · DOP853 · energy error 1.9×10⁻⁷ · ensembles of up to 2,000",
+                 Metric("20,000", "pendulums, live swarm"), Metric("273", "automated tests")],
+        detail="RK4 · RK45 · DOP853 · energy error 1.9×10⁻⁷ · Lyapunov exponents",
         tech="python · numpy · scipy · matplotlib · pyodide · pytest",
         visual="pendulum",
     ),
@@ -475,7 +475,7 @@ BADGES: dict[str, list[tuple[str, str, str, str]]] = {
     ],
     "double-pendulum": [
         ("dp-python", "python", ">=3.10", "https://github.com/Krishiv-Vaid/double-pendulum/blob/main/pyproject.toml"),
-        ("dp-tests", "tests", "150 pytest", "https://github.com/Krishiv-Vaid/double-pendulum/tree/main/tests"),
+        ("dp-tests", "tests", "273 pytest", "https://github.com/Krishiv-Vaid/double-pendulum/tree/main/tests"),
         ("dp-integrators", "integrators", "RK4 · RK45 · DOP853", "https://github.com/Krishiv-Vaid/double-pendulum#physics"),
         ("dp-demo", "demo", "pyodide · live", "https://krishiv-vaid.github.io/double-pendulum/"),
         ("dp-license", "license", "MIT", "https://github.com/Krishiv-Vaid/double-pendulum/blob/main/LICENSE"),
