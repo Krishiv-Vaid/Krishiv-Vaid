@@ -11,7 +11,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-dark-compact.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-dark.svg">
-  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light.svg" width="100%" alt="Krishiv Vaid, drawn in monospaced characters from a photograph, beside a terminal-style summary: University of Waterloo, studying math, computer science and statistics; uptime counted from June 22, 2008; focus on ML, AI4Science and mathematics; Software Engineer at USAMO Guide and Waterloo Rocketry, Machine Learning Engineer at Orangutany; research on fast radio bursts at the Perimeter Institute and harmonic analysis at the University of Toronto; Python, C++, TypeScript; krishvaid.me; kvaid@uwaterloo.ca.">
+  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light.svg" width="100%" alt="Krishiv Vaid, drawn in monospaced characters from a photograph, beside a terminal-style summary: University of Waterloo, studying computer science and combinatorics and optimization; uptime counted from June 22, 2008; focus on ML, AI4Science and mathematics; Software Engineer at USAMO Guide and Waterloo Rocketry, Machine Learning Engineer at Orangutany; research on fast radio bursts at the Perimeter Institute and harmonic analysis at the University of Toronto; Python, C++, TypeScript; krishvaid.me; kvaid@uwaterloo.ca.">
 </picture>
 
 <picture>
@@ -21,7 +21,7 @@
   <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/sections/01-about-light.svg" width="100%" alt="01 about">
 </picture>
 
-I study computer science and statistics at the **University of Waterloo**.
+I study computer science and combinatorics and optimization at the **University of Waterloo**.
 
 I like building things where code and math meet: physics simulations, machine learning tools, and the web apps around them. Right now that means USAMO Guide, ground software for Waterloo Rocketry, and helping search for fast radio bursts at the Perimeter Institute.
 
@@ -47,6 +47,12 @@ When I'm not coding, I'm usually playing chess, swimming, or stuck on a math pro
 - **[Perimeter Institute for Theoretical Physics](https://perimeterinstitute.ca)** · Research Assistant, Fast Radio Bursts · helping with Kendrick Smith’s work on finding millisecond radio bursts with the CHIME and CHORD telescopes
 - **[University of Toronto, Department of Mathematics](https://www.math.toronto.edu)** · Research Assistant, Harmonic Analysis · L<sup>p</sup> bounds for maximal averages
 - **STEMinate** · Research Intern, Brain–Computer Interfaces · sole author of *[Dream Engineering](https://doi.org/10.5281/zenodo.24373952)*
+
+<sub><b>papers</b></sub>
+
+- **[Coefficientwise log-concavity of the *q*-*m*-Narayana numbers](https://doi.org/10.5281/zenodo.25618139)** · preprint, Dec 2026 · computer-assisted proof of a conjecture of Rodelet–Causse and Tevlin · [code](https://github.com/Krishiv-Vaid/q-narayana-log-concavity)
+- **[Sorting Pairs in Bins: Exact Values Through 39 and a Recurrence for Odd Sizes](https://hexagonmath.org/2612.07537v1)** · preprint, Dec 2026 · the fewest exchanges that solve Winkler's sorting puzzle · [code](https://github.com/Krishiv-Vaid/winkler-pairs)
+- **[Dream Engineering](https://doi.org/10.5281/zenodo.24373952)** · preprint, Nov 2026 · a review of brain–computer interfaces and neurostimulation for influencing dreams
 
 Full details at [krishvaid.me](https://krishvaid.me).
 
@@ -115,6 +121,13 @@ Full details at [krishvaid.me](https://krishvaid.me).
   <br><sub>&nbsp;<a href="https://github.com/Krishiv-Vaid/centsible">repository</a> · <a href="https://centsible-ca.netlify.app/">live app</a> · my first hackathon win</sub>
 </p>
 
+<br>
+
+<sub><b>also</b></sub>
+
+- **[Endgame](https://github.com/Krishiv-Vaid/endgame)** · chess engine from scratch in C++20, self-measured at 3246 ± 29 on the CCRL Blitz scale · [play it in your browser](https://krishiv-vaid.github.io/endgame/)
+- **[Tablin](https://github.com/Krishiv-Vaid/tablin)** · Chrome extension with a small companion that walks over and closes your distracting tabs
+
 <details>
 <summary><sub>&nbsp;all public repositories</sub></summary>
 <br>
@@ -124,6 +137,11 @@ Full details at [krishvaid.me](https://krishvaid.me).
 | [`double-pendulum`](https://github.com/Krishiv-Vaid/double-pendulum) | chaos laboratory for the double pendulum; dashboard runs in the browser via Pyodide | active · [demo](https://krishiv-vaid.github.io/double-pendulum/) |
 | [`centsible`](https://github.com/Krishiv-Vaid/centsible) | savings planner for teens in Ontario · BHSS hackathon winner | live · [app](https://centsible-ca.netlify.app/) |
 | [`tinytorch`](https://github.com/Krishiv-Vaid/tinytorch) | deep learning framework from scratch in C++20: autodiff to any order, AVX2/AVX-512 kernels benchmarked against OpenBLAS, a graph compiler, and GPT-2/Llama inference checked against PyTorch | active |
+| [`endgame`](https://github.com/Krishiv-Vaid/endgame) | chess engine from scratch in C++20 with a neural network trained on its own games; board and game review run in the browser via WebAssembly | active · [play](https://krishiv-vaid.github.io/endgame/) |
+| [`tablin`](https://github.com/Krishiv-Vaid/tablin) | Chrome extension: a companion that closes distracting tabs and keeps you company through focus sessions | active |
+| [`q-narayana-log-concavity`](https://github.com/Krishiv-Vaid/q-narayana-log-concavity) | paper, programs and certificates for the *q*-*m*-Narayana proof | preprint |
+| [`winkler-pairs`](https://github.com/Krishiv-Vaid/winkler-pairs) | paper, optimal solutions and verifier for Sorting Pairs in Bins | preprint |
+| [`math-papers`](https://github.com/Krishiv-Vaid/math-papers) | notes on open problems, starting with Erdős #647 and #307 | early |
 | [`personal-website`](https://github.com/Krishiv-Vaid/personal-website) | source for [krishvaid.me](https://krishvaid.me): my work, research and projects in plain HTML, CSS and JavaScript (no framework, no build step), with light and dark themes and a visitor counter on a Cloudflare Worker | live |
 | [`Krishiv-Vaid`](https://github.com/Krishiv-Vaid/Krishiv-Vaid) | this profile: ASCII portrait pipeline, koi pond, live stats, all generated | daily |
 </details>
