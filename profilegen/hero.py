@@ -26,7 +26,7 @@ SECTIONS: list[tuple[str | None, list[tuple[str, str]]]] = [
     ("experience", [
         ("usamo-guide", "Software Engineer"),
         ("wat-rocketry", "Software Engineer"),
-        ("orangutany", "Machine Learning Engineer"),
+        ("orangutany", "Software Engineer"),
     ]),
     ("research", [
         ("perimeter", "Fast Radio Bursts"),
