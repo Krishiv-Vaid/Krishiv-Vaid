@@ -11,7 +11,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-dark-compact.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-dark.svg">
-  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light.svg" width="100%" alt="Krishiv Vaid, drawn in monospaced characters from a photograph, beside a terminal-style summary: University of Waterloo, studying computer science and combinatorics and optimization; uptime counted from June 22, 2008; focus on ML, AI4Science and mathematics; Software Engineer at USAMO Guide and Waterloo Rocketry, Machine Learning Engineer at Orangutany; research on fast radio bursts at the Perimeter Institute and harmonic analysis at the University of Toronto; Python, C++, TypeScript; krishvaid.me; kvaid@uwaterloo.ca.">
+  <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/output/portrait-light.svg" width="100%" alt="Krishiv Vaid, drawn in monospaced characters from a photograph, beside a terminal-style summary: University of Waterloo, studying computer science and statistics; uptime counted from June 22, 2008; focus on ML, AI4Science and mathematics; Software Engineer at USAMO Guide and Waterloo Rocketry, Machine Learning Engineer at Orangutany; research on fast radio bursts at the Perimeter Institute and harmonic analysis at the University of Toronto; Python, C++, TypeScript; krishvaid.me; kvaid@uwaterloo.ca.">
 </picture>
 
 <picture>
@@ -21,7 +21,7 @@
   <img src="https://raw.githubusercontent.com/Krishiv-Vaid/Krishiv-Vaid/main/assets/sections/01-about-light.svg" width="100%" alt="01 about">
 </picture>
 
-I study computer science and combinatorics and optimization at the **University of Waterloo**.
+I study computer science and statistics at the **University of Waterloo**.
 
 I like building things where code and math meet: physics simulations, machine learning tools, and the web apps around them. Right now that means USAMO Guide, ground software for Waterloo Rocketry, and helping search for fast radio bursts at the Perimeter Institute.
 
