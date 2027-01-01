@@ -1,0 +1,82 @@
+{
+  "contributions": 616,
+  "koi": 7,
+  "adults": 6,
+  "current_index": 6,
+  "current_fed": 16,
+  "current_stage": "Fry",
+  "current_length_px": 23.9,
+  "next_koi_at": 700,
+  "colours": [
+    {
+      "name": "C++",
+      "hex": "#eb336a",
+      "count": 290
+    },
+    {
+      "name": "HTML",
+      "hex": "#e34c26",
+      "count": 121
+    },
+    {
+      "name": "private / no code",
+      "hex": "#6b7078",
+      "count": 95
+    },
+    {
+      "name": "Python",
+      "hex": "#2e73ac",
+      "count": 78
+    },
+    {
+      "name": "TypeScript",
+      "hex": "#3178c6",
+      "count": 17
+    },
+    {
+      "name": "TeX",
+      "hex": "#68a527",
+      "count": 9
+    },
+    {
+      "name": "JavaScript",
+      "hex": "#ebd633",
+      "count": 6
+    }
+  ],
+  "leaves": [
+    {
+      "name": "C++",
+      "share": 0.3487,
+      "hex": "#a5807a",
+      "source": "#f34b7d"
+    },
+    {
+      "name": "Python",
+      "share": 0.3188,
+      "hex": "#518d9c",
+      "source": "#3572A5"
+    },
+    {
+      "name": "JavaScript",
+      "share": 0.1917,
+      "hex": "#a5b06a",
+      "source": "#f1e05a"
+    },
+    {
+      "name": "TypeScript",
+      "share": 0.1319,
+      "hex": "#578896",
+      "source": "#3178c6"
+    },
+    {
+      "name": "other",
+      "share": 0.009,
+      "hex": "#8a9691",
+      "source": "#8b949e"
+    }
+  ],
+  "day": "2027-01-01",
+  "stale": false,
+  "inputs_hash": "c0911b953260112f"
+}
